@@ -14,5 +14,9 @@ public class Main {
         double mean = descriptiveStatistics.getMean();
         double median = descriptiveStatistics.getPercentile(50);
         double standardDeviation = descriptiveStatistics.getStandardDeviation();
+
+        System.out.println("Média: " + mean);
+        System.out.println("Mediana: " + median);
+        System.out.println("Desvio padrão: " + standardDeviation);
     }
 }
